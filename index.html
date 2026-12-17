@@ -134,6 +134,7 @@ a { color:#2f5bd8; }
 .copy-btn:hover { background:#1f45b5; }
 .copy-btn.done { background:#22a35a; }
 @media print { .copy-btn { display:none; } }
+.cover .logo { display:block; max-width: 360px; max-height: 140px; margin: 10px 0 0; }
 </style>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
@@ -161,8 +162,8 @@ document.addEventListener('DOMContentLoaded', function () {
   <div class="badge">PYTHON &middot; GAME DESIGN</div>
   <h1>Intro to Pygame:<br>Level Up Your Loops</h1>
   <p class="sub">A step-by-step guide to building your first games</p>
-  <div class="grid"><span style="background:#2f5bd8"></span><span style="background:#ffdc00"></span><span style="background:#ff8c00"></span><span style="background:#22a35a"></span><span style="background:#c81e1e"></span></div>
-  <p class="note">Name: ______________________________________<br><br>Scroll down to see the contents. Click any section to jump right to it. Use the blue <strong>Copy</strong> button on any code box to copy it into VS Code.</p>
+  <img class="logo" src="pygame_logo.png" alt="Pygame logo" onerror="this.style.display='none'">
+  <p class="note">Scroll down to see the contents. Click any section to jump right to it. Use the blue <strong>Copy</strong> button on any code box to copy it into VS Code.</p>
 </div>
 <div id="contents"><h1>Contents</h1><p class="hint">Click a section to jump to it. The &#8593; Contents button at the top of every section brings you back here.</p><ol><li><a href="#welcome"><span class="lab">Start here</span><span class="t">Welcome to Pygame</span></a></li><li><a href="#step1"><span class="lab">Step 1</span><span class="t">Install Pygame in VS Code</span></a></li><li><a href="#step2"><span class="lab">Step 2</span><span class="t">The Code Every Pygame File Needs</span></a></li><li><a href="#p1"><span class="lab">Program 1</span><span class="t">Your First Window</span></a></li><li><a href="#p2"><span class="lab">Program 2</span><span class="t">Drawing Shapes</span></a></li><li><a href="#p3"><span class="lab">Program 3</span><span class="t">Make It Move (Bouncing Ball)</span></a></li><li><a href="#p4"><span class="lab">Program 4</span><span class="t">Keyboard Control</span></a></li><li><a href="#p5"><span class="lab">Program 5</span><span class="t">Catch the Stars (Your First Real Game)</span></a></li><li><a href="#final"><span class="lab">Challenge</span><span class="t">Build Your Own Mini Game</span></a></li><li><a href="#cheat"><span class="lab">Reference</span><span class="t">Pygame Cheat Sheet</span></a></li></ol></div>
 <section id="welcome"><div class="top"><span class="kicker">Start here</span><a class="back" href="#contents">&#8593; Contents</a></div><h1>Welcome to Pygame</h1><p>You finished your loop arcade project, so now you get to build real games with windows, colors, movement, and keyboard controls. <strong>Pygame</strong> is a Python library (a toolbox of extra code) that game makers use to draw shapes, move characters, and check when things crash into each other.</p>
